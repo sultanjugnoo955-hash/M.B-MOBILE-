@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">M.B Mobile</string>
+    <string name="shop_tagline">Smartphones • Accessories • Repairing</string>
+    <string name="action_add">Add</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_khata">Khata</string>
+    <string name="nav_repairs">Repairs</string>
+    <string name="nav_bills">Bills</string>
+</resources>

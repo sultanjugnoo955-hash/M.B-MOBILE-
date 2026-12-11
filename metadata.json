@@ -1,0 +1,6 @@
+{
+  "name": "M.B Mobile",
+  "description": "Mobile & accessories shop management for inventory, daily hisab-kitab, customer udhar khata, mobile repairing jobs, and printable/shareable digital bills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
